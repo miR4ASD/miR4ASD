@@ -25,7 +25,7 @@ All miRNA names from different studies are standardized to miRBase version 22.1 
 
 ## ℹ️ Key Features
 
-**Expression Evidence**
+### **Expression Evidence**
 
 * Comprehensive collection of miRNA expression alterations reported in human ASD case–control studies, highlighting the biological sample types in which each miRNA has been reported as dysregulated.
 
@@ -38,7 +38,7 @@ All miRNA names from different studies are standardized to miRBase version 22.1 
   * Complementary evidence from genetic and bioinformatics studies.
   * Detailed information on individual studies.
 
-🧬 **Genetic and Other Evidence**
+### 🧬 **Genetic and Other Evidence**
 
 * Collection of genetic and bioinformatics findings supporting the potential involvement of miRNAs in ASD.
 
