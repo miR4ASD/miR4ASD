@@ -13,15 +13,18 @@ It also integrates complementary information from external resources, including 
 This resource is designed for researchers working in neurogenetics, transcriptomics, and biomarker discovery. Its goal is to enable rapid identification of previously reported miRNAs and support the selection of strong candidates for future ASD-focused studies.
 All miRNA names from different studies are standardized to miRBase version 22.1 (https://www.mirbase.org/). 
 
+
 If you use this database, **please cite**: 
 > Marques AR, Martiniano H, Vilela J, Vicente AM. miR4ASD: A Database of Human microRNAs Associated with Autism Spectrum Disorder. Current Issues in Molecular Biology. 2026; 48(10):1044. https://doi.org/10.3390/cimb48101044
+
 
 🌐 ***miR4ASD* website:** [https://miR4ASD.github.io/miR4ASD](https://miR4ASD.github.io/miR4ASD)  
 📁 **Repository:** [https://github.com/miR4ASD/miR4ASD](https://github.com/miR4ASD/miR4ASD)
 
 ---
 
-## Key Features
+## ℹ️ Key Features
+
 
 * **Interactive Triple Tables:** Fast, client-side exploration using DataTables 2.0 with pagination, column sorting, and CSV export.
   * **Expression Studies Tab:** Precursor/mature miRNA, observed expression change, sample type (`Sample Type`), multi-study consistency synthesis (`Overall evidence`), cross-study genetic/bioinformatic support, and publication tallies (`# up`, `# down`, `Total studies`).
@@ -58,7 +61,23 @@ If you use this database, **please cite**:
 
 ---
 
-## Project Architecture
+## :computer: Project Architecture
+
+*miR4ASD* is implemented as a web-based database with a client-side architecture, providing interactive access to structured datasets without requiring local software installation.
+
+The main technologies used include:
+
+* HTML, CSS, and JavaScript: Web interface and interactive functionalities.
+
+* JSON: Structured representation of curated database records.
+
+* DataTables: Interactive data exploration, filtering, sorting, and export.
+
+* Chart.js: Interactive visualization of database information and functional enrichment results.
+
+* g:Profiler API: Dynamic functional enrichment analysis.
+
+The repository contains the source files and structured datasets supporting the miR4ASD web interface.
 
 ```
 mir4ASD/
@@ -90,3 +109,10 @@ mir4ASD/
 ## License & Citation
 
 * **Data & Application License:** [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
+
+
+## :speech_balloon: Contact and Feedback
+
+We welcome scientific feedback, suggestions, and information on relevant studies that may contribute to future updates of *miR4ASD*.
+
+For questions, comments, or suggestions, please contact the research team.
