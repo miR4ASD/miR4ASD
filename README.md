@@ -18,6 +18,7 @@ If you use this database, **please cite**:
 > Marques AR, Martiniano H, Vilela J, Vicente AM. miR4ASD: A Database of Human microRNAs Associated with Autism Spectrum Disorder. Current Issues in Molecular Biology. 2026; 48(10):1044. https://doi.org/10.3390/cimb48101044
 
 
+
 🌐 ***miR4ASD* website:** [https://miR4ASD.github.io/miR4ASD](https://miR4ASD.github.io/miR4ASD)  
 📁 **Repository:** [https://github.com/miR4ASD/miR4ASD](https://github.com/miR4ASD/miR4ASD)
 
@@ -63,53 +64,25 @@ If you use this database, **please cite**:
 
 ## :computer: Project Architecture
 
-*miR4ASD* is implemented as a web-based database with a client-side architecture, providing interactive access to structured datasets without requiring local software installation.
+* *miR4ASD* is implemented as a web-based database with a client-side architecture, providing interactive access to structured datasets without requiring local software installation.
 
-The main technologies used include:
+* The main technologies used include:
 
-* HTML, CSS, and JavaScript: Web interface and interactive functionalities.
+  * HTML, CSS, and JavaScript: Web interface and interactive functionalities.
+  * JSON: Structured representation of curated database records.
+  * DataTables: Interactive data exploration, filtering, sorting, and export.
+  * Chart.js: Interactive visualization of database information and functional enrichment results.
+  * g:Profiler API: Dynamic functional enrichment analysis.
 
-* JSON: Structured representation of curated database records.
+The repository contains the source files and structured datasets supporting the *miR4ASD* web interface.
 
-* DataTables: Interactive data exploration, filtering, sorting, and export.
-
-* Chart.js: Interactive visualization of database information and functional enrichment results.
-
-* g:Profiler API: Dynamic functional enrichment analysis.
-
-The repository contains the source files and structured datasets supporting the miR4ASD web interface.
-
-```
-mir4ASD/
-├── process_data.py                      # Python ETL pipeline (Excel + GFF3 + miRTarBase 10.0 + SFARI -> JSON feeds)
-├── index.html                           # Single-page frontend application
-├── Tabelas_miR4ASD(site)_15.09.2026.xlsx# Latest curated primary dataset
-├── Tables_for_help_tab.xlsx             # Standardized methodologies & diagnostic tools definitions
-├── hsa.gff3                             # miRBase v22.1 human miRNA annotations
-├── raw_data/                            # Raw reference datasets
-│   ├── hsa_MTI.csv                      # miRTarBase 10.0 experimentally validated targets
-│   ├── sfari_genes.csv                  # SFARI Gene autism risk scores
-│   └── Tabelas_miR4ASD(site)_15.09.2026.xlsx # Literature-curated primary tables
-├── expression_studies.json              # Processed JSON feed: Expression studies
-├── other_studies.json                   # Processed JSON feed: Genetic & other studies
-├── target_genes.json                    # Processed JSON feed: Experimental target interactions
-├── study_details.json                   # Processed JSON feed: Study metadata & DOIs
-├── help_methods.json                    # Processed JSON feed: Molecular methodologies
-├── help_diagnostic_tools.json           # Processed JSON feed: Clinical diagnostic tools
-├── statistics.json                      # Processed JSON feed: Summary statistics
-├── pyproject.toml                       # Project configuration (uv, ruff, pytest)
-├── Makefile                             # Automation workflows (build, test, lint, serve)
-├── images/                              # Charts, figures, and workflow diagrams
-├── tests/                               # Automated unit and Playwright E2E tests
-└── docs/                                # Technical documentation
-    └── data_dictionary.md               # Complete data dictionary & column reference
-```
 
 ---
 
-## License & Citation
+## ⚖️ License & Citation
 
 * **Data & Application License:** [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
+* If you use *miR4ASD* database in your research, please cite the associated publication.
 
 ---
 
