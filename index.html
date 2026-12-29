@@ -2522,7 +2522,7 @@
                             <div class="bg-light p-3 rounded-3 border mb-3">
                                 <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
                                     <div class="d-flex align-items-center gap-2">
-                                        <span class="small fw-bold text-secondary text-uppercase" style="letter-spacing: 0.05em;">Resolved Target Genes:</span>
+                                        <span class="small fw-bold text-secondary text-uppercase" style="letter-spacing: 0.05em;">Target Genes:</span>
                                         <button class="btn btn-link btn-xs p-0 text-decoration-none text-primary fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#geneEditorCollapse" aria-expanded="false" aria-controls="geneEditorCollapse" title="Toggle custom gene symbols input panel">
                                             <i class="fa-solid fa-pen-to-square me-1"></i>Edit / Paste Custom Gene Symbols ▾
                                         </button>
@@ -2552,7 +2552,7 @@
                                     Run Overrepresentation Analysis:
                                 </span>
                                 <button class="btn btn-link btn-xs p-0 text-decoration-none text-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#advancedSettingsCollapse" aria-expanded="false" aria-controls="advancedSettingsCollapse" title="Toggle advanced ontology sources and statistical significance parameters">
-                                    <i class="fa-solid fa-sliders text-primary me-1"></i>Advanced Parameters & Ontologies ▾
+                                    <i class="fa-solid fa-sliders text-primary me-1"></i>Advanced Parameters ▾
                                 </button>
                             </div>
 
@@ -2561,13 +2561,13 @@
                                 <div class="card p-3 border rounded-3 bg-light shadow-none">
                                     <div class="row g-3">
                                         <div class="col-lg-7 col-12">
-                                            <label class="form-label fw-bold text-secondary mb-2 small text-uppercase" style="letter-spacing: 0.05em;">Ontology & Pathway Databases</label>
+                                            <label class="form-label fw-bold text-secondary mb-2 small" style="letter-spacing: 0.05em;">Ontology & Pathway Databases</label>
                                             <div class="row row-cols-2 row-cols-sm-3 g-2">
                                                 <div class="col">
                                                     <div class="form-check">
                                                         <input class="form-check-input gprofiler-source" type="checkbox" value="GO:BP" id="src-gobp" checked>
                                                         <label class="form-check-label small" for="src-gobp">
-                                                            <span class="badge badge-source badge-gobp me-1">GO:BP</span> Biological Process
+                                                            <span class="badge badge-source badge-gobp me-1">GO:BP</span> Gene Ontology Biological Process
                                                         </label>
                                                     </div>
                                                 </div>
@@ -2575,7 +2575,7 @@
                                                     <div class="form-check">
                                                         <input class="form-check-input gprofiler-source" type="checkbox" value="GO:MF" id="src-gomf" checked>
                                                         <label class="form-check-label small" for="src-gomf">
-                                                            <span class="badge badge-source badge-gomf me-1">GO:MF</span> Molecular Function
+                                                            <span class="badge badge-source badge-gomf me-1">GO:MF</span> Gene Ontology Molecular Function
                                                         </label>
                                                     </div>
                                                 </div>
@@ -2583,7 +2583,7 @@
                                                     <div class="form-check">
                                                         <input class="form-check-input gprofiler-source" type="checkbox" value="GO:CC" id="src-gocc" checked>
                                                         <label class="form-check-label small" for="src-gocc">
-                                                            <span class="badge badge-source badge-gocc me-1">GO:CC</span> Cellular Component
+                                                            <span class="badge badge-source badge-gocc me-1">GO:CC</span> Gene Ontology Cellular Component
                                                         </label>
                                                     </div>
                                                 </div>
@@ -2591,7 +2591,7 @@
                                                     <div class="form-check">
                                                         <input class="form-check-input gprofiler-source" type="checkbox" value="KEGG" id="src-kegg" checked>
                                                         <label class="form-check-label small" for="src-kegg">
-                                                            <span class="badge badge-source badge-kegg me-1">KEGG</span> Pathways
+                                                            <span class="badge badge-source badge-kegg me-1">KEGG</span> KEGG Pathways
                                                         </label>
                                                     </div>
                                                 </div>
@@ -2599,7 +2599,7 @@
                                                     <div class="form-check">
                                                         <input class="form-check-input gprofiler-source" type="checkbox" value="REAC" id="src-reac" checked>
                                                         <label class="form-check-label small" for="src-reac">
-                                                            <span class="badge badge-source badge-reac me-1">REAC</span> Reactome
+                                                            <span class="badge badge-source badge-reac me-1">REAC</span> Reactome Pathways
                                                         </label>
                                                     </div>
                                                 </div>
@@ -2607,7 +2607,7 @@
                                                     <div class="form-check">
                                                         <input class="form-check-input gprofiler-source" type="checkbox" value="HP" id="src-hp" checked>
                                                         <label class="form-check-label small" for="src-hp">
-                                                            <span class="badge badge-source badge-hp me-1">HP</span> Phenotype
+                                                            <span class="badge badge-source badge-hp me-1">HP</span> Human Phenotype Ontology
                                                         </label>
                                                     </div>
                                                 </div>
@@ -2624,7 +2624,7 @@
                                         <div class="col-lg-5 col-12">
                                             <div class="row g-2">
                                                 <div class="col-6">
-                                                    <label for="threshold-method" class="form-label fw-bold text-secondary mb-1 small text-uppercase" style="letter-spacing: 0.05em;">Multiple Testing</label>
+                                                    <label for="threshold-method" class="form-label fw-bold text-secondary mb-1 small" style="letter-spacing: 0.05em;">Multiple Testing</label>
                                                     <select id="threshold-method" class="form-select form-select-sm" aria-label="Significance Threshold Method">
                                                         <option value="g_SCS" selected>g:SCS (Recommended)</option>
                                                         <option value="fdr">Benjamini-Hochberg FDR</option>
@@ -2632,7 +2632,7 @@
                                                     </select>
                                                 </div>
                                                 <div class="col-6">
-                                                    <label for="threshold-value" class="form-label fw-bold text-secondary mb-1 small text-uppercase" style="letter-spacing: 0.05em;">Threshold</label>
+                                                    <label for="threshold-value" class="form-label fw-bold text-secondary mb-1 small" style="letter-spacing: 0.05em;">Significance Threshold</label>
                                                     <select id="threshold-value" class="form-select form-select-sm" aria-label="Significance Cutoff">
                                                         <option value="0.01">p_adj &lt; 0.01</option>
                                                         <option value="0.05" selected>p_adj &lt; 0.05</option>
