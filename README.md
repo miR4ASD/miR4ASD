@@ -25,10 +25,9 @@ All miRNA names from different studies are standardized to miRBase version 22.1 
 
 ## ℹ️ Key Features
 
-### **Expression Evidence**
+### Expression Evidence
 
 * Comprehensive collection of miRNA expression alterations reported in human ASD case–control studies, highlighting the biological sample types in which each miRNA has been reported as dysregulated.
-
 * Available information includes:
   * Precursor and mature miRNA identifiers.
   * Direction of expression alterations.
@@ -38,28 +37,39 @@ All miRNA names from different studies are standardized to miRBase version 22.1 
   * Complementary evidence from genetic and bioinformatics studies.
   * Detailed information on individual studies.
 
-### 🧬 **Genetic and Other Evidence**
+### 🧬 Genetic and Other Evidence
 
 * Collection of genetic and bioinformatics findings supporting the potential involvement of miRNAs in ASD.
-
 * Available information includes:
   * Copy number variants (CNVs).
   * Single nucleotide variants (SNVs).
   * Single nucleotide polymorphisms (SNPs).
-  * Findings from complementary computational studies.
+  * Evidence from computational studies.
   * Cross-references to available expression evidence.
   * Study methodologies and descriptions.
 
+### 🎯 Target Gene Information
 
-  * **Subtable Methodology & Diagnostic Reactivity:** Main table rows are reactively filtered based on matching nested study records in expandable child rows.
-  * **Cross-Tab Filter Memory & Single-Click Reset:** Filters remain active during tab navigation and can be cleared instantly.
-* **Master-Detail Expandable Rows:** Click the `+` icon on any entry to reveal nested study metadata including DOI hyperlinks, multi-cohort sample sizes (ASD vs. control counts formatted as distinct pill badges for semicolon-separated cohorts), sample types, sample subtypes, diagnostic tools, and origin countries.
-* **Help Tab & Reference Specifications:**
-  * **Interactive Data Dictionary:** Full in-app specification accordion detailing definitions, purpose, and categorical values across all tables.
-  * **Molecular Methodologies Table:** Standardized definitions and study types for assays (RT-qPCR, Small RNA-seq, WES, WGS, SNP array, etc.).
-  * **Clinical Diagnostic Tools Table:** Detailed catalog of clinical criteria and rating instruments (DSM-5, ADOS, ADI-R, CARS, SRS, etc.).
-* **Automatic miRBase Hyperlinking:** Precursor hairpins and mature miRNAs automatically resolve to their respective [miRBase](https://www.mirbase.org/) entry pages.
-* **High-Resolution Visualizations:** Interactive About section containing curation workflows, distribution charts, and image lightbox zoom.
+* Exploration of experimentally supported miRNA–target gene interactions retrieved from *miRTarBase* version 10.0, with target genes cross-referenced against the SFARI Gene database to identify ASD susceptibility genes and their corresponding evidence categories.
+* Available information includes:
+  * Precursor and mature miRNA identifiers.
+  * Target gene symbols and descriptions.
+  * SFARI Gene susceptibility classifications.
+  * Experimental support classifications (Functional MTI and Weak Support).
+  * Experimental validation techniques.
+  * References to the original publications.
+
+### Functional Enrichment Analysis
+
+* Interactive functional enrichment analysis of target genes associated with user-selected miRNAs, implemented through the *g:Profiler* platform.
+* This functionality enables users to:
+  * Select miRNAs of interest.
+  * Retrieve their experimentally supported target genes.
+  * Explore and customize the target gene set.
+  * Identify target genes implicated in ASD susceptibility.
+  * Investigate enriched biological processes, molecular functions, cellular components, pathways, and phenotypes.
+  * Visualize and export functional enrichment results.
+* Supported resources include Gene Ontology (GO), KEGG, Reactome, WikiPathways, and Human Phenotype Ontology (HPO).
 
 ---
 
