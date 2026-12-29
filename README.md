@@ -59,7 +59,7 @@ All miRNA names from different studies are standardized to miRBase version 22.1 
   * Experimental validation techniques.
   * References to the original publications.
 
-### Functional Enrichment Analysis
+### 🫧 Functional Enrichment Analysis
 
 * Interactive functional enrichment analysis of target genes associated with user-selected miRNAs, implemented through the *g:Profiler* platform.
 * This functionality enables users to:
@@ -108,6 +108,13 @@ All miRNA names from different studies are standardized to miRBase version 22.1 
   * Information on clinical diagnostic tools.
   * Guidance on database functionalities and filtering options.
 
+---
+
+## :globe_with_meridians: Accessing and Using *miR4ASD*
+
+* *miR4ASD* is freely accessible through its online interactive web interface, without requiring software installation or programming expertise.
+* Users can explore the available evidence, apply advanced filters, investigate individual miRNAs and their target genes, perform functional enrichment analysis, and export selected data for downstream research.
+* Access the database: [miR4ASD](https://mir4asd.github.io/miR4ASD)
 
 ---
 
