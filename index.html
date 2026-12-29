@@ -1604,18 +1604,26 @@
                                                         </thead>
                                                         <tbody>
                                                             <tr>
-                                                                <td><span class="badge bg-light text-secondary border ms-1" style="font-size: 0.7rem;">Advanced Parameters</span> <strong>Multiple Testing</strong></td>
+                                                                <td><strong>Multiple Testing</strong> 
+                                                                    <span class="badge bg-light text-secondary border ms-1" style="font-size: 0.7rem;">Advanced Parameters</span></td>
                                                                 <td>Statistical method used to adjust enrichment p-values for multiple hypothesis testing, reducing the occurrence of false-positive results.</td>
                                                                 <td>
-                                                                    <span class="badge bg-light text-secondary border ms-1" style="font-size: 0.7rem;">g:SCS (Default)</span> g:Profiler multiple testing correction method that accounts for the number, size and overlap of functional gene sets to control false-positive enrichment results.<br>
-                                                                    <span class="badge bg-light text-secondary border ms-1" style="font-size: 0.7rem;">Bonferroni</span> Conservative multiple testing correction method that adjusts p-values according to the number of statistical tests performed, controlling the family-wise error rate (FWER).<br>
-                                                                    <span class="badge bg-light text-secondary border ms-1" style="font-size: 0.7rem;">Benjamini-Hochberg FDR</span> Controls the expected proportion of false discoveries among statistically significant results.<br>
-                                                                    </td>
+                                                                    <ul class="list-unstyled mb-0 ps-0" style="line-height: 1.35;">
+                                                                        <li class="mb-1" style="padding-left: 8px; text-indent: -8px;">
+                                                                        <span class="badge bg-light text-secondary border rounded-pill" style="font-size: 0.85em; text-indent: 0;">g:SCS (Default)</span> g:Profiler multiple testing correction method that accounts for the number, size and overlap of functional gene sets to control false-positive enrichment results.<br>
+                                                                        <span class="badge bg-light text-secondary border rounded-pill" style="font-size: 0.85em; text-indent: 0;">Bonferroni</span> Conservative multiple testing correction method that adjusts p-values according to the number of statistical tests performed, controlling the family-wise error rate (FWER).<br>
+                                                                        <span class="badge bg-light text-secondary border rounded-pill" style="font-size: 0.85em; text-indent: 0;">Benjamini-Hochberg FDR</span> Controls the expected proportion of false discoveries among statistically significant results.<br>
+                                                                        </li>
+                                                                    </ul>
+                                                                </td>
                                                             </tr>
                                                             <tr>
                                                                 <td><span class="badge bg-light text-secondary border ms-1" style="font-size: 0.7rem;">Advanced Parameters</span> <strong>Significance Threshold</strong></td>
                                                                 <td>Users can select the statistical significance threshold for functional enrichment results based on the adjusted p-value. Only functional terms with adjusted p-values below the selected threshold are retained.</td>
-                                                                <td><code>p_adj < 0.01</code>, <code>p_adj < 0.05</code> and <code>p_adj < 0.10</code>.</td>
+                                                                <td> <code>p_adj < 0.01</code>
+                                                                     <code>p_adj < 0.05</code> 
+                                                                     <code>p_adj < 0.10</code>.
+                                                                </td>
                                                             </tr>
                                                             <tr>
                                                                 <td><span class="badge bg-light text-secondary border ms-1" style="font-size: 0.7rem;">Bar Chart Metric</span> <strong>Significance Score</strong> </td>
