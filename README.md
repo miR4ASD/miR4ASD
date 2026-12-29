@@ -105,14 +105,16 @@ mir4ASD/
     └── data_dictionary.md               # Complete data dictionary & column reference
 ```
 
+---
 
 ## License & Citation
 
 * **Data & Application License:** [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
 
+---
 
 ## :speech_balloon: Contact and Feedback
 
-We welcome scientific feedback, suggestions, and information on relevant studies that may contribute to future updates of *miR4ASD*.
+* We welcome scientific feedback, suggestions, and information on relevant studies that may contribute to future updates of *miR4ASD*.
 
-For questions, comments, or suggestions, please contact the research team.
+* For questions, comments, or suggestions, please contact the research team.
