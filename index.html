@@ -1610,7 +1610,7 @@
                                                                 <td>
                                                                     <ul class="list-unstyled mb-0 ps-0" style="line-height: 1.35;">
                                                                         <li class="mt-2 mb-1" style="padding-left: 8px; text-indent: -8px;">
-                                                                        <span class="badge bg-info-subtle text-secondary border rounded-pill" style="font-size: 0.85em; padding-left: 8px; text-indent: 8px;">g:SCS</span> g:Profiler multiple testing correction method that accounts for the number, size and overlap of functional gene sets to control false-positive enrichment results.<br>
+                                                                        <span class="badge bg-info-subtle text-secondary border rounded-pill ms-2" style="font-size: 0.85em;">g:SCS</span> g:Profiler multiple testing correction method that accounts for the number, size and overlap of functional gene sets to control false-positive enrichment results.<br>
                                                                         <span class="badge bg-info-subtle text-secondary border rounded-pill" style="font-size: 0.85em; text-indent: 0;">Bonferroni</span> Conservative multiple testing correction method that adjusts p-values according to the number of statistical tests performed, controlling the family-wise error rate.<br>
                                                                         <span class="badge bg-info-subtle text-secondary border rounded-pill" style="font-size: 0.85em; text-indent: 0;">Benjamini-Hochberg (FDR)</span> Controls the expected proportion of false discoveries among statistically significant results.<br>
                                                                         </li>
@@ -1621,8 +1621,8 @@
                                                                 <td><strong>Significance Threshold</strong><br>
                                                                     <span class="badge bg-light text-secondary border ms-1 mt-2" style="font-size: 0.7rem; padding-left: 8px;">Advanced Parameters</span></td>
                                                                 <td>Allows users to define the statistical significance threshold for functional enrichment analysis, retaining only functional terms with adjusted p-values below the selected threshold.</td>
-                                                                <td class="ps-3"> 
-                                                                    <code>p_adj&lt;0.01</code><br><code>p_adj&lt;0.05</code><br><code>p_adj&lt;0.10</code>
+                                                                <td class="ps-2"> 
+                                                                    <code>p_adj &lt; 0.01</code><br><code>p_adj &lt; 0.05</code><br><code>p_adj &lt; 0.10</code>
                                                                 </td>
                                                             </tr>
                                                             <tr>
@@ -1633,12 +1633,12 @@
                                                             </tr>
                                                             <tr>
                                                                 <td><strong>Source</strong></td>
-                                                                <td>Curated biological pathway or gene ontology database queried.</td>
+                                                                <td>Biological knowledge resource from which the enriched functional term, pathway, or phenotype is retrieved.</td>
                                                                 <td>
-                                                                    <span class="badge badge-source badge-gobp me-1">GO:BP</span> Biological Process<br>
-                                                                    <span class="badge badge-source badge-gomf me-1">GO:MF</span> Molecular Function<br>
-                                                                    <span class="badge badge-source badge-gocc me-1">GO:CC</span> Cellular Component<br>
-                                                                    <span class="badge badge-source badge-kegg me-1">KEGG</span> Biological Pathways<br>
+                                                                    <span class="badge badge-source badge-gobp me-1">GO:BP</span> Gene Ontology Biological Process<br>
+                                                                    <span class="badge badge-source badge-gomf me-1">GO:MF</span> Gene Ontology Molecular Function<br>
+                                                                    <span class="badge badge-source badge-gocc me-1">GO:CC</span> Gene Ontology Cellular Component<br>
+                                                                    <span class="badge badge-source badge-kegg me-1">KEGG</span> KEGG Pathways<br>
                                                                     <span class="badge badge-source badge-reac me-1">REAC</span> Reactome Pathways<br>
                                                                     <span class="badge badge-source badge-hp me-1">HP</span> Human Phenotype Ontology<br>
                                                                     <span class="badge badge-source badge-wp me-1">WP</span> WikiPathways
@@ -1646,33 +1646,33 @@
                                                             </tr>
                                                             <tr>
                                                                 <td><strong>Term ID</strong></td>
-                                                                <td>Official ontology or pathway database identifier hyperlinking to the external source repository.</td>
-                                                                <td>e.g. <code>GO:0007268</code>, <code>KEGG:04724</code>, <code>REAC:R-HSA-112316</code>, <code>HP:0000729</code></td>
+                                                                <td>Official ontology or pathway database identifier. It includes a hyperlink to the corresponding external source repository.</td>
+                                                                <td>e.g., <code>GO:0007268</code>, <code>KEGG:04724</code>, <code>REAC:R-HSA-112316</code>, <code>HP:0000729</code>.</td>
                                                             </tr>
                                                             <tr>
                                                                 <td><strong>Term Name</strong></td>
-                                                                <td>Human-readable biological process, functional cascade, or clinical phenotype description.</td>
-                                                                <td>e.g. <em>chemical synaptic transmission</em>, <em>Glutamatergic synapse</em>, <em>Autistic behavior</em></td>
+                                                                <td>Descriptive name of the enriched biological process, molecular function, cellular component, pathway, or phenotype.</td>
+                                                                <td>e.g., <code>Chemical synaptic transmission</code>, <code>Glutamatergic synapse</code>, <code>Autistic behavior</code></td>
                                                             </tr>
                                                             <tr>
                                                                 <td><strong>Adjusted P-Value</strong></td>
-                                                                <td>Corrected statistical significance value for hypergeometric overrepresentation.</td>
-                                                                <td>Corrected via <code>g:SCS</code> (default), <code>Benjamini-Hochberg FDR</code>, or <code>Bonferroni</code> ($p_{\text{adj}} < 0.05$).</td>
+                                                                <td>Statistical significance of the observed enrichment after correction for multiple hypothesis testing. Lower values indicate stronger statistical evidence of enrichment.</td>
+                                                                <td>Numeric value (e.g., 2.35 × 10⁻⁶).</td>
                                                             </tr>
                                                             <tr>
-                                                                <td><strong>Overlap (k/N)</strong></td>
-                                                                <td>Ratio of user submitted target genes in term ($k$) relative to total submitted query size ($N$).</td>
-                                                                <td>e.g. <code>25 / 120</code> target genes intersecting the enriched term.</td>
+                                                                <td><strong>Overlap ($k$/$N$)</strong></td>
+                                                                <td>Number of query genes associated with the corresponding functional term ($k$) relative to the total number of query genes considered in the enrichment analysis ($N$).</td>
+                                                                <td>Two integer values displayed as $k$/$N$ (e.g., <code>12/150</code>).</td>
                                                             </tr>
                                                             <tr>
                                                                 <td><strong>Term Size</strong></td>
-                                                                <td>Total number of annotated human protein-coding genes belonging to this functional term.</td>
-                                                                <td>Positive integer (e.g. <code>210</code>, <code>450</code>, <code>1,280</code>).</td>
+                                                                <td>Total number of human genes annotated to the corresponding functional term within the effective statistical background, irrespective of the submitted query gene set.</td>
+                                                                <td>Positive integer (&ge; 1).</td>
                                                             </tr>
                                                             <tr>
                                                                 <td><strong>Intersecting Target Genes</strong></td>
-                                                                <td>List of user query target genes found in the term with clickable GeneCards links and SFARI autism risk confidence tiers.</td>
-                                                                <td>Clickable GeneCards links with symbol tokens (<span class="sfari-tag sfari-tag-cat1">1</span> Cat 1, <span class="sfari-tag sfari-tag-cat2">2</span> Cat 2, <span class="sfari-tag sfari-tag-cat3">3</span> Cat 3, <span class="sfari-tag sfari-tag-syn">S</span> Syndromic, <span class="sfari-tag-group"><span class="sfari-tag sfari-tag-cat2">2</span><span class="sfari-tag sfari-tag-syn">S</span></span> Dual Status).</td>
+                                                                <td>List of genes from the query gene set annotated to the corresponding functional term and contributing to its enrichment. Includes information on SFARI risk score.</td>
+                                                                <td>List of gene symbols (e.g., <code>PTEN</code>, <code>SHANK3</code>, <code>MECP2</code>).</td>
                                                             </tr>
                                                             
                                                         </tbody>
