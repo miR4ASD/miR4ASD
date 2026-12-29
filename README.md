@@ -5,15 +5,15 @@
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
 
-> *miR4ASD* is an open-access, literature-based database dedicated to microRNAs (miRNAs) associated with Autism Spectrum Disorder (ASD).
-> 
-> This database compiles manually curated evidence from peer-reviewed case-control studies investigating miRNA expression and genetic variation, providing a centralized resource for exploring the potential contribution of miRNAs to ASD pathophysiology.
-> It also integrates complementary information from external resources, including experimentally supported miRNA–target gene interactions, evidence supporting the involvement of target genes in ASD susceptibility, and functional enrichment analysis.
-> 
-> This resource is designed for researchers working in neurogenetics, transcriptomics, and biomarker discovery. Its goal is to enable rapid identification of previously reported miRNAs and support the selection of strong candidates for future ASD-focused studies.
-> All miRNA names from different studies are standardized to miRBase version 22.1 (https://www.mirbase.org/). 
->
-> If you use this database, **please cite**: 
+*miR4ASD* is an open-access, literature-based database dedicated to microRNAs (miRNAs) associated with Autism Spectrum Disorder (ASD).
+
+This database compiles manually curated evidence from peer-reviewed case-control studies investigating miRNA expression and genetic variation, providing a centralized resource for exploring the potential contribution of miRNAs to ASD pathophysiology.
+It also integrates complementary information from external resources, including experimentally supported miRNA–target gene interactions, evidence supporting the involvement of target genes in ASD susceptibility, and functional enrichment analysis.
+ 
+This resource is designed for researchers working in neurogenetics, transcriptomics, and biomarker discovery. Its goal is to enable rapid identification of previously reported miRNAs and support the selection of strong candidates for future ASD-focused studies.
+All miRNA names from different studies are standardized to miRBase version 22.1 (https://www.mirbase.org/). 
+
+If you use this database, **please cite**: 
 > Marques AR, Martiniano H, Vilela J, Vicente AM. miR4ASD: A Database of Human microRNAs Associated with Autism Spectrum Disorder. Current Issues in Molecular Biology. 2026; 48(10):1044. https://doi.org/10.3390/cimb48101044
 
 🌐 ***miR4ASD* website:** [https://miR4ASD.github.io/miR4ASD](https://miR4ASD.github.io/miR4ASD)  
