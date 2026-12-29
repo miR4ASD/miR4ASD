@@ -25,7 +25,7 @@ All miRNA names from different studies are standardized to miRBase version 22.1 
 
 ## ℹ️ Key Features
 
-### Expression Evidence
+### 📈 Expression Evidence
 
 * Comprehensive collection of miRNA expression alterations reported in human ASD case–control studies, highlighting the biological sample types in which each miRNA has been reported as dysregulated.
 * Available information includes:
@@ -70,6 +70,44 @@ All miRNA names from different studies are standardized to miRBase version 22.1 
   * Investigate enriched biological processes, molecular functions, cellular components, pathways, and phenotypes.
   * Visualize and export functional enrichment results.
 * Supported resources include Gene Ontology (GO), KEGG, Reactome, WikiPathways, and Human Phenotype Ontology (HPO).
+
+### 🔍 Advanced Filtering Options
+
+* Interactive filtering tools facilitate the identification of miRNAs, target genes, and studies of interest.
+* Available filters include:
+  * Precursor and mature miRNA identifiers.
+  * Biological sample type.
+  * Direction of expression alterations.
+  * Overall expression evidence.
+  * Number of independent studies.
+  * Genetic variant type.
+  * Experimental methodology.
+  * Clinical diagnostic tools.
+  * Target gene symbol.
+  * SFARI Gene susceptibility category.
+  * Experimental support type and validation technique.
+* Filters are maintained during navigation between database tables, facilitating integrated exploration of the available evidence.
+
+### 📋 Detailed Study Information
+
+* Expandable table entries provide access to additional information on individual studies, including, where available:
+  * Publication references and DOI links.
+  * Study descriptions.
+  * ASD and control sample sizes.
+  * Biological sample types and subtypes.
+  * Experimental methodologies.
+  * Clinical diagnostic tools.
+  * Countries of origin.
+
+### 📖 Help and Documentation
+
+* The database includes a dedicated "Help" section providing:
+  * A comprehensive data dictionary.
+  * Definitions of evidence categories and database fields.
+  * Descriptions of experimental methodologies.
+  * Information on clinical diagnostic tools.
+  * Guidance on database functionalities and filtering options.
+
 
 ---
 
