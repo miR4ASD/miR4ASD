@@ -4,14 +4,19 @@
 [![Package Manager: uv](https://img.shields.io/badge/Package%20Manager-uv-blueviolet.svg)](https://docs.astral.sh/uv/)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
-*miR4ASD* is an open-access, literature-based database that compiles human microRNAs (miRNAs) that were experimentally associated with Autism Spectrum Disorder (ASD). It includes manually curated data from peer-reviewed case-control studies, covering gene expression and genetic variant analysis. All miRNA names from different studies are standardized to miRBase version 22.1 (https://www.mirbase.org/). The database also integrates complementary information from external resources, including miRNA-target interactions, evidence supporting the involvement of target genes in ASD risk, and functional enrichment analysis of target genes.
 
-This resource is designed for researchers working in neurogenetics, transcriptomics, and biomarker discovery. Its goal is to enable rapid identification of previously reported miRNAs and support the selection of strong candidates for future ASD-focused studies.
+> *miR4ASD* is an open-access, literature-based database dedicated to microRNAs (miRNAs) associated with Autism Spectrum Disorder (ASD).
+> 
+> This database compiles manually curated evidence from peer-reviewed case-control studies investigating miRNA expression and genetic variation, providing a centralized resource for exploring the potential contribution of miRNAs to ASD pathophysiology.
+> It also integrates complementary information from external resources, including experimentally supported miRNA–target gene interactions, evidence supporting the involvement of target genes in ASD susceptibility, and functional enrichment analysis.
+> 
+> This resource is designed for researchers working in neurogenetics, transcriptomics, and biomarker discovery. Its goal is to enable rapid identification of previously reported miRNAs and support the selection of strong candidates for future ASD-focused studies.
+> All miRNA names from different studies are standardized to miRBase version 22.1 (https://www.mirbase.org/). 
+>
+> If you use this database, **please cite**: 
+> Marques AR, Martiniano H, Vilela J, Vicente AM. miR4ASD: A Database of Human microRNAs Associated with Autism Spectrum Disorder. Current Issues in Molecular Biology. 2026; 48(10):1044. https://doi.org/10.3390/cimb48101044
 
-If you use this database, **please cite**: 
-Marques, A. R.; Martiniano, H.; Vilela, J.; Vicente, A. M. *miR4ASD*: A Database of Human microRNAs Associated with Autism Spectrum Disorder. *Preprints* 2026, 2026070543. https://doi.org/10.20944/preprints202607.0543.v1
-
-🌐 **Live Application:** [https://miR4ASD.github.io/miR4ASD](https://miR4ASD.github.io/miR4ASD)  
+🌐 ***miR4ASD* website:** [https://miR4ASD.github.io/miR4ASD](https://miR4ASD.github.io/miR4ASD)  
 📁 **Repository:** [https://github.com/miR4ASD/miR4ASD](https://github.com/miR4ASD/miR4ASD)
 
 ---
@@ -81,103 +86,6 @@ mir4ASD/
     └── data_dictionary.md               # Complete data dictionary & column reference
 ```
 
-📖 **Detailed Data Dictionary:** See [`docs/data_dictionary.md`](docs/data_dictionary.md) for full descriptions of all table headers, data types, sources of truth, and categorical enumerations.
-
----
-
-## Quick Start & Usage
-
-### Prerequisites
-* Python 3.10+
-* [`uv`](https://docs.astral.sh/uv/) (recommended) or standard `pip`
-
-### 1. Environment Setup
-
-Using `uv` (recommended):
-```bash
-# Sync dependencies from pyproject.toml
-uv sync
-```
-
-Alternatively with standard `pip`:
-```bash
-pip install pandas openpyxl pytest ruff
-```
-
----
-
-### 2. Processing Data (ETL Pipeline)
-
-To re-process the raw Excel dataset ([`raw_data/Tabelas_miR4ASD(site)_15.09.2026.xlsx`](raw_data/Tabelas_miR4ASD(site)_15.09.2026.xlsx)) and regenerate all JSON feeds:
-
-```bash
-# Using Makefile
-make data
-
-# Or directly with Python
-python3 process_data.py
-# Or with uv
-uv run python process_data.py
-```
-
-This updates:
-* `expression_studies.json`
-* `other_studies.json`
-* `target_genes.json`
-* `study_details.json`
-* `help_methods.json`
-* `help_diagnostic_tools.json`
-* `statistics.json`
-
----
-
-### 3. Running the Local Web Server
-
-Browsers block local asynchronous `fetch()` requests when opening `index.html` via `file:///`. Use a local web server to preview:
-
-```bash
-# Using Makefile
-make serve
-
-# Or directly with Python
-python3 -m http.server 8000
-```
-
-Then navigate to: **[http://localhost:8000](http://localhost:8000)** in your browser.
-
----
-
-### 4. Running Tests, Linting & Formatting
-
-```bash
-# Run pytest test suite
-make test
-# (or: uv run pytest)
-
-# Run ruff linter
-make lint
-# (or: uv run ruff check .)
-
-# Format code with ruff
-make format
-# (or: uv run ruff format .)
-```
-
----
-
-## Makefile Reference
-
-| Target | Description |
-| :--- | :--- |
-| `make data` | Executes `process_data.py` to regenerate JSON feeds. |
-| `make serve` | Launches a local HTTP development server at `http://localhost:8000`. |
-| `make test` | Runs the automated `pytest` suite in `tests/`. |
-| `make lint` | Runs `ruff` checks across all Python files. |
-| `make format` | Formats all Python code using `ruff`. |
-| `make clean` | Cleans temporary cache and build artifacts. |
-| `make help` | Displays help information for all targets. |
-
----
 
 ## License & Citation
 
