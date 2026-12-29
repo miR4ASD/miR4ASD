@@ -118,6 +118,21 @@ All miRNA names from different studies are standardized to miRBase version 22.1 
 
 ---
 
+## :card_index: Data Sources and External Resources
+
+*miR4ASD* integrates manually curated scientific literature with information from established biological databases and analytical resources.
+
+| Resource | Application in miR4ASD |
+| --- | --- |
+| [miRBase](https://www.mirbase.org/) | Standardization of miRNA nomenclature and identifiers (version 22.1). |
+| [miRTarBase](https://mirtarbase.cuhk.edu.cn/) | Experimentally supported miRNA–target gene interactions (version 10.0). |
+| [SFARI Gene](https://gene.sfari.org/) | Identification and classification of genes implicated in ASD susceptibility. |
+| [g:Profiler](https://biit.cs.ut.ee/gprofiler/gost) | Functional enrichment analysis of target genes. |
+| [GeneCards](https://www.genecards.org/) | Complementary target gene information. |
+| [PubMed](https://pubmed.ncbi.nlm.nih.gov/) | Access to original scientific publications. |
+
+---
+
 ## :computer: Project Architecture
 
 * *miR4ASD* is implemented as a web-based database with a client-side architecture, providing interactive access to structured datasets without requiring local software installation.
