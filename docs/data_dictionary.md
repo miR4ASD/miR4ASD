@@ -1,30 +1,73 @@
-# miR4ASD Data Dictionary & Column Reference
+# *miR4ASD* Data Dictionary & Column Reference
 
-This document provides a comprehensive specification of all tables, columns, definitions, and allowed values/formats used in the **miR4ASD** database and web application.
+This document provides detailed definitions of the data fields, table columns, analysis parameters, visualization metrics, and their corresponding allowed values and formats available in the *miR4ASD* database and web application.
 
 ---
 
-## Sources of Truth for the Data Dictionary
+## Sources for the Data Dictionary
 
-The miR4ASD data dictionary is governed by a multi-tier hierarchy of authoritative sources:
+The *miR4ASD* data dictionary is based on manually curated research data, external reference databases, and supporting documentation used to develop and maintain the database.
 
-1. **Primary Curated Research Workbooks (Upstream Clinical & Experimental Curation)**
-   - **`raw_data/Tabelas_miR4ASD(site)_15.09.2026.xlsx`**: The definitive upstream workbook maintained by the research team containing three core sheets:
-     - `miRNA_expression_studies`: Curated microRNA differential expression findings in ASD versus neurotypical controls, standardized sample types, directional deregulation, and publication tallies.
-     - `miRNA_other_studies`: Curated genomic variants (CNVs, SNVs, SNPs) impacting microRNA loci, along with cross-study expression evidence.
-     - `miRNA_study_details`: Publication-level clinical and methodological metadata including cohort sizes (ASD and Control sample counts), diagnostic instruments (DSM-5, ADOS, ADI-R, CARS, etc.), experimental methods, sample types/subtypes, and DOI links.
-   - **`Tables_for_help_tab.xlsx`**: Authoritative definitions and standardized descriptions for molecular profiling methodologies (`help_methods.json`) and clinical diagnostic tools (`help_diagnostic_tools.json`).
+### 1. Curated Research Data
 
-2. **External Curated Reference Databases (Target Validations & Biological Ontologies)**
-   - **miRTarBase 10.0 (`raw_data/hsa_MTI.csv`)**: Sole authoritative external reference database for experimentally validated miRNA-target interactions (functional reporter assays, Western blots, qPCR, CLIP-Seq). *Note: DIANA-TarBase is no longer used in this version.*
-   - **SFARI Gene (`raw_data/sfari_genes.csv`)**: Authoritative autism risk gene repository providing curated risk tiers (Category 1 High Confidence, Category 2 Strong Candidate, Category 3 Suggestive Evidence, and Syndromic).
-   - **miRBase v22.1 (`hsa.gff3`)**: Definitive genomic coordinates, accession IDs (MI / MIMAT), and stem-loop hairpin precursor / mature miRNA nomenclature.
-   - **g:Profiler REST API**: Live functional enrichment query engine computing corrected hypergeometric overrepresentation statistics across Gene Ontology (GO:BP, GO:MF, GO:CC), KEGG, Reactome, and Human Phenotype Ontology.
+- **miRNA Expression Studies**:
+  Curated findings from human ASD case–control miRNA expression studies, including standardized miRNA identifiers, biological sample types, direction of  differential expression, and supporting study counts.
 
-3. **In-Repository Technical & Application Specifications (Operational Source of Truth)**
-   - **`docs/data_dictionary.md`**: This document—the comprehensive technical and user-facing specification defining schemas, definitions, and allowed values/formats.
-   - **`process_data.py`**: The deterministic ETL pipeline that validates, harmonizes column names across Excel revisions, generates production JSON feeds, and parses `docs/data_dictionary.md` into `data_dictionary.json`.
-   - **In-App Data Dictionary (`index.html` `#dictionaryAccordion`)**: The interactive, user-facing specification embedded in the Help tab of the web application.
+- **Genetic & Other Studies**:
+  Curated findings from genetic and bioinformatics studies investigating miRNAs in ASD, including reported genetic variants (CNVs, SNVs, and SNPs) and supporting evidence from expression studies.
+
+- **Study Details**:
+  Study-level information, including cohort sizes (ASD and control groups), diagnostic tools, experimental methodologies, biological sample types and subtypes,
+  and publication DOI links.
+
+- **Supporting Documentation**:
+  Standardized definitions and descriptions of experimental methodologies and diagnostic tools.
+
+### 2. External Reference Databases and Resources
+
+- **miRTarBase v10.0**:
+  Source of experimentally supported miRNA–target gene
+  interactions, including experimental evidence,
+  validation assays, and associated publications.
+
+- **SFARI Gene**:
+  Reference database used to identify ASD susceptibility
+  genes and their corresponding evidence categories
+  (Category Syndromic, Category 1 – High Confidence, Category 2 – Strong Candidate, and
+  Category 3 – Suggestive Evidence).
+
+- **miRBase v22.1**:
+  Reference database used to standardize human precursor
+  and mature miRNA nomenclature and accession identifiers
+  (MI and MIMAT).
+
+- **g:Profiler REST API**:
+  Resource used to perform functional enrichment analysis,
+  including statistical significance assessment and multiple
+  testing correction across the following functional
+  annotation resources:
+
+  - Gene Ontology – Biological Process (GO:BP)
+  - Gene Ontology – Molecular Function (GO:MF)
+  - Gene Ontology – Cellular Component (GO:CC)
+  - KEGG Pathways (KEGG)
+  - Reactome Pathways (REAC)
+  - WikiPathways (WP)
+  - Human Phenotype Ontology (HP)
+
+### 3. Supporting Database Documentation
+
+- **Data Dictionary**:
+  Detailed definitions of data fields, table columns,
+  analysis parameters, visualization metrics, and their
+  corresponding allowed values and formats.
+
+- **Help Section**:
+  User-facing documentation available within the
+  *miR4ASD* web application, providing guidance on
+  database content, functionality, data interpretation,
+  and available filtering options.
+
 
 ---
 
