@@ -71,7 +71,7 @@ The *miR4ASD* data dictionary is based on manually curated research data, extern
 
 ---
 
-## 1. Expression Studies Table (`expression_studies.json`)
+## 1. Expression Studies Table
 
 This section provides information on human miRNAs identified in case-control expression studies of Autism Spectrum Disorder (ASD), including their expression patterns, sample types, and supporting evidence.
 
@@ -79,17 +79,17 @@ This section provides information on human miRNAs identified in case-control exp
 | :--- | :--- | :--- |
 | **Precursor miRNA (hairpin)** | Name of the stem-loop precursor miRNA (hairpin), according to miRBase nomenclature (v22.1). It includes a hyperlink to the corresponding miRBase entry. | e.g. `hsa-let-7a-1`, `hsa-mir-146a`, `hsa-mir-155`. |
 | **Mature miRNA** | Name of the functional, single-stranded mature miRNA derived from a precursor miRNA, according to miRBase nomenclature (v22.1). It includes a hyperlink to the corresponding miRBase entry. | e.g. `hsa-let-7a-5p`, `hsa-miR-146a-5p`, `hsa-miR-155-5p`. |
-| **Expression change (ASD vs. controls)** | Direction of differential expression statistically reported in the ASD cohort versus neurotypical controls. | <span class="badge bg-success-subtle text-success border me-1"><i class="fa-solid fa-arrow-up me-1"></i>Upregulated</span> Increased expression in ASD<br><span class="badge bg-danger-subtle text-danger border mt-1 me-1"><i class="fa-solid fa-arrow-down me-1"></i>Downregulated</span> Decreased expression in ASD |
+| **Expression change (ASD vs. controls)** | Direction of differential expression statistically reported in the ASD cohort versus neurotypical controls. | `Upregulated` Increased expression in ASD<br> `Downregulated` Decreased expression in ASD |
 | **Sample Type** | Biological tissue, fluid, or cell type used for miRNA analysis (e.g., saliva, blood, post-mortem brain tissue [brain], neural stem cells [NSCs], olfactory mucosal stem cells [OMSCs], lymphoblastoid cell lines [LCLs], and umbilical cord). | e.g. `Blood`, `Brain`, `Saliva`, `LCLs`, `NSCs`, `OMSCs`, `Umbilical cord`. |
-| **Overall evidence** | Classification of expression evidence based on the direction and consistency of miRNA dysregulation across independent ASD studies included in *miR4ASD*. | <ul class="list-unstyled mb-0 ps-0" style="line-height: 1.6;"><li class="mb-2"><span class="badge bg-success-subtle text-success border">Consistent upregulation</span> Reported in &ge;2 independent studies, with all studies showing increased expression of the miRNA.</li><li class="mb-2"><span class="badge bg-danger-subtle text-danger border">Consistent downregulation</span> Reported in &ge;2 independent studies, with all studies showing decreased expression of the miRNA.</li><li class="mb-2"><span class="badge bg-warning-subtle text-warning-emphasis border">Conflicting evidence</span> Reported in &ge;2 independent studies, with opposing directions of differential expression (both increased and decreased expression of the miRNA).</li><li><span class="badge bg-info-subtle text-info-emphasis border">Single-study evidence</span> Only one study reported altered miRNA expression in individuals with ASD, with no independent replication among the studies included in the database.</li></ul> |
-| **Evidence from other studies** | Additional evidence linking the miRNA to ASD from bioinformatics or genetic studies. | <ul class="list-unstyled mb-0 ps-0" style="line-height: 1.6;"><li class="mb-2"><span class="badge bg-success-subtle text-success border me-1">Bioinformatics</span> Evidence from bioinformatics studies.</li><li class="mb-2"><span class="badge bg-info-subtle text-info border me-1">Genetics: SNP</span> Evidence from genetic association studies evaluating SNPs associated with ASD.</li><li class="mb-2"><span class="badge bg-danger-subtle text-danger border me-1">Genetics: SNV</span> Evidence from sequencing studies (WES or WGS) reporting SNVs involving miRNA genes.</li><li><span class="badge bg-warning-subtle text-warning-emphasis border me-1">Genetics: CNV</span> Evidence from genetic studies reporting CNVs involving miRNA genes.</li></ul> |
+| **Overall evidence** | Classification of expression evidence based on the direction and consistency of miRNA dysregulation across independent ASD studies included in *miR4ASD*. | <li>`Consistent upregulation` Reported in &ge;2 independent studies, with all studies showing increased expression of the miRNA.</li><li> `Consistent downregulation` Reported in &ge;2 independent studies, with all studies showing decreased expression of the miRNA.</li><li> `Conflicting evidence` Reported in &ge;2 independent studies, with opposing directions of differential expression (both increased and decreased expression of the miRNA).</li><li> `Single-study evidence` Only one study reported altered miRNA expression in individuals with ASD, with no independent replication among the studies included in the database.</li> |
+| **Evidence from other studies** | Additional evidence linking the miRNA to ASD from bioinformatics or genetic studies. | <li>`Bioinformatics` Evidence from bioinformatics studies.</li><li> `Genetics: SNP` Evidence from genetic association studies evaluating SNPs associated with ASD.</li><li> `Genetics: SNV` Evidence from sequencing studies (WES or WGS) reporting SNVs involving miRNA genes.</li><li> `Genetics: CNV` Evidence from genetic studies reporting CNVs involving miRNA genes.</li>|
 | **# up** | Number of independent peer-reviewed studies reporting upregulation of the miRNA in individuals with ASD compared with controls. | Positive integer (&ge;1) |
 | **# down** | Number of independent peer-reviewed studies reporting downregulation of the miRNA in individuals with ASD compared with controls. | Positive integer (&ge;1) |
 | **Total studies** | Sum of all independent expression studies evaluating this miRNA in ASD. | Positive integer (&ge;1) |
 
 ---
 
-## 2. Genetic & Other Studies Table (`other_studies.json`)
+## 2. Genetic & Other Studies Table
 
 This section provides information on human miRNAs implicated in Autism Spectrum Disorder (ASD), based on evidence from genetic and bioinformatics studies.
 
@@ -105,7 +105,7 @@ This section provides information on human miRNAs implicated in Autism Spectrum 
 
 ---
 
-## 3. Nested Study Details Metadata (`study_details.json`)
+## 3. Study Metadata
 
 This section provides detailed information from the original studies included in *miR4ASD*. The information is accessible by clicking the "+" button associated with each miRNA entry in the *Expression Studies* and *Genetic and Other Studies* tabs.
 
@@ -113,54 +113,54 @@ This section provides detailed information from the original studies included in
 | :--- | :--- | :--- |
 | **Study** | Reference to the original publication, displayed using the first author’s surname and publication year and linked to the corresponding publication. | Author (year) format, with a hyperlink to the original publication (e.g. `Mor (2015)`, `Wu (2016)`, `Toma (2015)`). |
 | **Description** | Brief description of the study, including the main experimental approach, biological sample analyzed, and miRNA-related analysis performed. | Free-text study description; no predefined categorical values. |
-| **Sample Type** <span class="text-muted" style="font-size: 0.8rem;">(Tissue Type)</span> | Broad classification of the biological sample used for miRNA analysis. | e.g., `Brain`, `Blood`, `Saliva`, `Umbilical cord`, `Other`. |
-| **Sample Subtype** <span class="text-muted" style="font-size: 0.8rem;">(Tissue Subtype)</span> | Specific biological material, cell type, or anatomical region analyzed within the corresponding sample type. | Free text specifying the biological material, cell type, or anatomical region analyzed (e.g., plasma, serum, whole blood, LCLs, NSCs, or specific post-mortem brain regions). |
+| **Sample Type** <span class="text-muted" style="font-size: 0.8rem;"></span> | Broad classification of the biological sample used for miRNA analysis. | e.g., `Brain`, `Blood`, `Saliva`, `Umbilical cord`, `Other`. |
+| **Sample Subtype** <span class="text-muted" style="font-size: 0.8rem;"></span> | Specific biological material, cell type, or anatomical region analyzed within the corresponding sample type. | Free text specifying the biological material, cell type, or anatomical region analyzed (e.g., `plasma`, `serum`, `whole blood`, `LCLs`, `NSCs`, or specific `post-mortem brain regions`). |
 | **Methodology** | Experimental or analytical method used to generate or analyze the data reported in the study. | e.g., `RT-qPCR`, `Small RNA-seq`, `RNA-seq`, `miRNA microarray`, `WES`, `WGS`, `SNP array`, `aCGH`. |
-| **Diagnostic Tools** | Diagnostic criteria and/or standardized assessment instruments used to establish or support ASD diagnosis in study participants. | e.g. `DSM-5`, `DSM-IV`, `DSM-IV-TR`, `ADI-R`, `ADOS`, `CARS`, `ABC`, `GARS`, `SRS`. N/A indicates that diagnostic information was not available or not reported in the publication. |
+| **Diagnostic Tools** | Diagnostic criteria and/or standardized assessment instruments used to establish or support ASD diagnosis in study participants. | e.g. `DSM-5`, `DSM-IV`, `DSM-IV-TR`, `ADI-R`, `ADOS`, `CARS`, `ABC`, `GARS`, `SRS`. `N/A` indicates that diagnostic information was not available or not reported in the publication. |
 | **ASD Samples** | Number of ASD samples analyzed in each study, with separate sample groups or analysis stages reported when applicable. | Number of ASD samples (*N*), reported as a single value or separately for distinct study groups, cohorts, analysis stages, or methodologies (e.g., ASN *N* = 31). |
 | **Control Samples** | Number of control samples analyzed in each study, with separate sample groups or analysis stages reported when applicable. | Number of control samples (*N*), reported as a single value or separately for distinct study groups, cohorts, analysis stages, or methodologies (e.g., Control *N* = 30). |
 | **Country** | Country where the study was conducted and/or population reported for the participants included in the study. | e.g., `USA`, `Brazil`, `China`, `Italy`, `Japan`. |
 
 ---
 
-## 4. Validated Target Genes Table (`target_genes.json`)
+## 4. Target Genes Table
 
 This section contains information on experimentally validated target genes of ASD-associated miRNAs, retrieved from **miRTarBase** version 10.0. It provides miRNA-target gene interactions and their supporting experimental evidence, enabling users to explore potential regulatory relationships. Additionally, it includes **SFARI Gene** evidence classifications, indicating the strength of evidence supporting the involvement of these target genes in ASD risk.
 
 | Column name | Definition & Purpose | Allowed Values & Formats |
 | :--- | :--- | :--- |
-| **Precursor miRNA** | Corresponding genomic stem-loop hairpins encoding the targeting mature miRNA. | Semicolon-separated miRBase precursor IDs. |
-| **Mature miRNA** | Mature microRNA guiding target mRNA recognition (links to miRBase). | Standardized to miRBase v22.1. |
-| **Target Gene** | Official HGNC Gene Symbol of the validated mRNA target (links to GeneCards). | e.g. `PTEN`, `SHANK3`, `MECP2`, `CHD8`, `AGO1`, `AGO4` |
-| **Gene Description** | Full descriptive name of the target protein-coding gene. | e.g. *phosphatase and tensin homolog*, *SH3 and multiple ankyrin repeat domains 3* |
-| **ASD Susceptibility (SFARI)** | Evidence category assigned to the target gene by SFARI Gene (Simons Foundation Autism Research Initiative), a database that curates genes implicated in ASD risk and classifies them according to the strength of evidence supporting their association with ASD. | <ul class="list-unstyled mb-0 ps-0"><li><span class="badge bg-danger-subtle text-danger border rounded-pill"><span class="sfari-tag sfari-tag-cat1 me-1">1</span>SFARI Category 1</span> High Confidence: Genes with strong genetic evidence supporting their association with ASD, typically including at least three <em>de novo</em> likely gene-disrupting mutations.</li><li><span class="badge border rounded-pill" style="background-color: #fef3c7; color: #92400e;"><span class="sfari-tag sfari-tag-cat2 me-1">2</span>SFARI Category 2</span> Strong Candidate: Genes supported by substantial genetic evidence, such as two <em>de novo</em> likely gene-disrupting mutations or compelling genome-wide association evidence.</li><li><span class="badge bg-info-subtle text-info border rounded-pill"><span class="sfari-tag sfari-tag-cat3 me-1">3</span>SFARI Category 3</span> Suggestive Evidence: Genes with preliminary evidence of association with ASD, such as a single <em>de novo</em> likely gene-disrupting mutation or an unreplicated association.</li><li><span class="badge border rounded-pill" style="background-color: #f3e9ff; color: #6b21a5;"><span class="sfari-tag sfari-tag-syn me-1">S</span>SFARI Syndromic</span> Genes associated with increased ASD risk and additional clinical features characteristic of a genetic syndrome.</li><li><span class="badge bg-light text-secondary border rounded-pill">None</span> Genes not listed in the SFARI Gene database.</li></ul> |
-| **Database Source** | Curated database source for experimentally validated target interactions. In this version, all interactions are derived exclusively from miRTarBase 10.0 (DIANA-TarBase is no longer used). | <span class="badge bg-success-subtle text-success border px-2 py-1 rounded-pill"><i class="fa-solid fa-database me-1"></i>miRTarBase 10.0</span> |
-| **Support Type** | Experimental support classification of the miRNA-target interaction from miRTarBase 10.0. | <ul class="mb-0 ps-3"><li><span class="badge bg-success-subtle text-success border rounded-pill">Functional MTI:</span> Supported by at least one functional microRNA-target interaction (Luciferase Reporter, Western Blot, qPCR, Northern Blot, ELISA, etc.).</li><li><span class="badge bg-secondary-subtle text-secondary border rounded-pill">Weak Support:</span> Supported only by weak-evidence functional interactions.</li></ul> |
-| **PubMed Reference** | PubMed Identifiers (PMIDs) linking directly to the primary research articles. | Clickable PMID badges (e.g. `24312487`, `20144220`). |
-| **Experiments** | Exact laboratory techniques used to confirm the miRNA-target interaction. | Semicolon-separated methods (e.g. `Luciferase reporter assay`, `Western blot`, `HITS-CLIP`, `RT-qPCR`). |
+| **Precursor miRNA** | Name of the stem-loop precursor miRNA (hairpin), according to miRBase nomenclature (v22.1). It includes a hyperlink to the corresponding miRBase entry. | e.g., `hsa-mir-34a`, `hsa-mir-106b`, `hsa-mir-211`. |
+| **Mature miRNA** | Name of the stem-loop precursor miRNA (hairpin), according to miRBase nomenclature (v22.1). It includes a hyperlink to the corresponding miRBase entry. | e.g., `hsa-mir-34a`, `hsa-mir-106b`, `hsa-mir-211`. |
+| **Target Gene** | Official HGNC gene symbol of an experimentally validated target of the corresponding miRNA. It includes a hyperlink to the corresponding GeneCards entry. | e.g. `PTEN`, `SHANK3`, `MECP2`, `CHD8`, `AGO1`, `AGO4` |
+| **ASD Susceptibility (SFARI)** | 	Evidence category assigned to the target gene by SFARI Gene (Simons Foundation Autism Research Initiative), a database that curates genes implicated in ASD risk and classifies them according to the strength of evidence supporting their association with ASD. | `SFARI Category 1` High Confidence: Genes with strong genetic evidence supporting their association with ASD, typically including at least three <em>de novo</em> likely gene-disrupting mutations.<li> `SFARI Category 2` Strong Candidate: Genes supported by substantial genetic evidence, such as two <em>de novo</em> likely gene-disrupting mutations or compelling genome-wide association evidence.</li><li> `SFARI Category 3` Suggestive Evidence: Genes with preliminary evidence of association with ASD, such as a single <em>de novo</em> likely gene-disrupting mutation or an unreplicated association.</li><li> `SFARI Syndromic` Genes associated with increased ASD risk and additional clinical features characteristic of a genetic syndrome.</li><li> `None` Genes not listed in the SFARI Gene database.</li> |
+| **Support Type** | 	Classification of miRNA-target interactions (MTIs) based on the experimental evidence reported in miRTarBase v10.0. | `Functional MTI` miRNA-target interaction is supported by strong experimental evidence (Reporter assay, qPCR or Western blot).</li><li> `Weak Support` miRNA-target interaction is supported by other type of experiments (e.g., pSILAC, microarray).</li> |
+| **PubMed Reference** | Reference for the original publication reporting the miRNA-target interaction, with a hyperlink to the corresponding PubMed record. | PubMed identifier (PMID, e.g.,`24312487`, `20144220`, `23974008`). |
+| **Experiments** | Experimental methods used to validate the miRNA-target interaction, as reported in miRTarBase v10.0. | e.g., `Luciferase reporter assay`, `Western blot`, `RT-qPCR`, `Microarray`, `HITS-CLIP`, `PAR-CLIP`, `ChIP-seq`, `pSILAC`, `Immunohistochemistry`, `Flow cytometry`. |
 
 ---
 
-## 5. Functional Enrichment Analysis & g:Profiler Fields
+## 5. Functional Enrichment Analysis
 
 This section allows users to perform functional enrichment analyses by selecting ASD-associated miRNAs and/or their target genes. Gene Ontology (GO) and pathway enrichment analyses are executed through the **g:Profiler** REST API, and the results are displayed on the *miR4ASD* website, highlighting enriched biological processes and pathways associated with the selected target genes.
 
 | Column name | Definition & Purpose | Allowed Values & Formats |
 | :--- | :--- | :--- |
-| **Source** | Curated biological pathway or gene ontology database queried. | <span class="badge badge-source badge-gobp me-1">GO:BP</span> Biological Process<br><span class="badge badge-source badge-gomf me-1">GO:MF</span> Molecular Function<br><span class="badge badge-source badge-gocc me-1">GO:CC</span> Cellular Component<br><span class="badge badge-source badge-kegg me-1">KEGG</span> Biological Pathways<br><span class="badge badge-source badge-reac me-1">REAC</span> Reactome Pathways<br><span class="badge badge-source badge-hp me-1">HP</span> Human Phenotype Ontology<br><span class="badge badge-source badge-wp me-1">WP</span> WikiPathways |
-| **Term ID** | Official ontology or pathway database identifier hyperlinking to the external source repository. | e.g. `GO:0007268`, `KEGG:04724`, `REAC:R-HSA-112316`, `HP:0000729` |
-| **Term Name** | Human-readable biological process, functional cascade, or clinical phenotype description. | e.g. *chemical synaptic transmission*, *Glutamatergic synapse*, *Autistic behavior* |
-| **Adjusted P-Value** | Corrected statistical significance value for hypergeometric overrepresentation. | Corrected via `g:SCS` (default), `Benjamini-Hochberg FDR`, or `Bonferroni` ($p_{\text{adj}} < 0.05$). |
-| **Overlap (k/N)** | Ratio of user submitted target genes in term ($k$) relative to total submitted query size ($N$). | e.g. `25 / 120` target genes intersecting the enriched term. |
+| Multiple Testing `Advanced Parameters` | Statistical method used to adjust enrichment p-values for multiple hypothesis testing, reducing the occurrence of false-positive results. | <li>`g:SCS` g:Profiler multiple testing correction method that accounts for the number, size and overlap of functional gene sets to control false-positive enrichment results.</li><li>`Bonferroni` Conservative multiple testing correction method that adjusts p-values according to the number of statistical tests performed, controlling the family-wise error rate.</li><li>`Benjamini-Hochberg (FDR)` Controls the expected proportion of false discoveries among statistically significant results.</li> |
+| Significance Threshold `Advanced Parameters` | Allows users to define the statistical significance threshold for functional enrichment analysis, retaining only functional terms with adjusted p-values below the selected threshold. | <li>`p_adj < 0.01`</li><li>`p_adj < 0.05`</li><li>`p_adj < 0.10`</li> |
+| Significance Score `Bar Chart Metric` | Adjusted enrichment p-values in negative log10 scale [−log₁₀(Adjusted p-value)]. Higher scores indicate stronger statistical evidence of enrichment. | Non-negative numeric value. |
+| **Source** | Biological knowledge resource from which the enriched functional term, pathway, or phenotype is retrieved. | `GO:BP` Gene Ontology Biological Process<br>`GO:MF` Gene Ontology Molecular Function<br>`GO:CC` Cellular Component<br>`KEGG` KEGG Pathways<br>`REAC` Reactome Pathways<br>`HP` Human Phenotype Ontology<br>`WP` WikiPathways |
+| **Term ID** | Official ontology or pathway database identifier. It includes a hyperlink to the corresponding external source repository. | e.g., `GO:0007268`, `KEGG:04724`, `REAC:R-HSA-112316`, `HP:0000729` |
+| **Term Name** | Descriptive name of the enriched biological process, molecular function, cellular component, pathway, or phenotype. | e.g., `chemical synaptic transmission`, `Glutamatergic synapse`, `Autistic behavior` |
+| **Adjusted P-Value** | Statistical significance of the observed enrichment after correction for multiple hypothesis testing. Lower values indicate stronger statistical evidence of enrichment. | Numeric value (e.g., `2.35 × 10⁻⁶`). |
+| **Overlap ($k$ / $N$)** | Number of query genes associated with the corresponding functional term ($k$) relative to the total number of query genes considered in the enrichment analysis ($N$). | Two integer values displayed as $k$ / $N$ (e.g., `12/150`) |
 | **Term Size** | Total number of annotated human protein-coding genes belonging to this functional term. | Positive integer (e.g. `210`, `450`, `1,280`). |
-| **Intersecting Target Genes** | List of user query target genes found in the term with clickable GeneCards links and SFARI autism risk confidence tiers. | Clickable GeneCards links with symbol tokens (<span class="sfari-tag sfari-tag-cat1">1</span> Cat 1, <span class="sfari-tag sfari-tag-cat2">2</span> Cat 2, <span class="sfari-tag sfari-tag-cat3">3</span> Cat 3, <span class="sfari-tag sfari-tag-syn">S</span> Syndromic, <span class="sfari-tag-group"><span class="sfari-tag sfari-tag-cat2">2</span><span class="sfari-tag sfari-tag-syn">S</span></span> Dual Status). |
-| **Significance Score** <span class="badge bg-light text-secondary border ms-1" style="font-size: 0.7rem;">Bar Chart Metric</span> | Ranking metric used in Top 15 enrichment visualization charts: $-\log_{10}(p_{\text{adj}})$. | Higher values denote stronger statistical enrichment and lower false discovery rates. |
+| **Intersecting Target Genes** | List of genes from the query gene set annotated to the corresponding functional term and contributing to its enrichment. Includes information on SFARI risk score. | List of gene symbols (e.g., `PTEN`, `SHANK3`, `MECP2`). |
 
 ---
 
-## 6. Experimental Methodologies Reference Table (`help_methods.json`)
+## 6. Experimental Methodologies
 
-Standardized molecular profiling assays, high-throughput sequencing technologies, and cytogenetic platforms used across the expression and genetic studies in miR4ASD.
+Standardized molecular profiling assays, high-throughput sequencing technologies, and cytogenetic platforms used across the expression and genetic studies in *miR4ASD*.
 
 | Method Abbreviation | Method | Study Type | Description |
 | :--- | :--- | :--- | :--- |
@@ -177,7 +177,7 @@ Standardized molecular profiling assays, high-throughput sequencing technologies
 
 ---
 
-## 7. Clinical Diagnostic Tools Reference Table (`help_diagnostic_tools.json`)
+## 7. Clinical Diagnostic Tools and Assessment Instruments
 
 Standardized clinical diagnostic criteria, structured interview schedules, and behavioral rating scales reported across included publications to characterize ASD cohorts.
 
@@ -192,3 +192,19 @@ Standardized clinical diagnostic criteria, structured interview schedules, and b
 | **ABC** | Autism Behavior Scale |
 | **GARS** | Gilliam Autism Rating Scale |
 | **SRS** | Social Responsiveness Scale |
+
+---
+
+## 8. How to cite *miR4ASD*
+
+* If you use *miR4ASD* in your research, please cite the following publication:
+
+Marques AR, Martiniano H, Vilela J, Vicente AM. miR4ASD: A Database of Human microRNAs Associated with Autism Spectrum Disorder. *Current Issues in Molecular Biology*. 2026; 48(10):1044. https://doi.org/10.3390/cimb48101044
+
+* If your work uses information or analyses obtained from external resources integrated into *miR4ASD*, please also cite the corresponding original resources:
+  * `miRBase` https://www.mirbase.org/
+  * `miRTarBase` https://mirtarbase.cuhk.edu.cn/
+  * `g:Profiler` https://biit.cs.ut.ee/gprofiler/
+
+
+
