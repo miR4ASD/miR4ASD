@@ -1610,7 +1610,7 @@
                                                                 <td>
                                                                     <ul class="list-unstyled mb-0 ps-0" style="line-height: 1.35;">
                                                                         <li class="mt-2 mb-1" style="padding-left: 8px; text-indent: -8px;">
-                                                                        <span class="badge bg-info-subtle text-secondary border rounded-pill ms-2" style="font-size: 0.85em;">g:SCS</span> g:Profiler multiple testing correction method that accounts for the number, size and overlap of functional gene sets to control false-positive enrichment results.<br>
+                                                                        <span class="badge bg-info-subtle text-secondary border rounded-pill ms-2" style="font-size: 0.85em; text-indent: 0;">g:SCS</span> g:Profiler multiple testing correction method that accounts for the number, size and overlap of functional gene sets to control false-positive enrichment results.<br>
                                                                         <span class="badge bg-info-subtle text-secondary border rounded-pill" style="font-size: 0.85em; text-indent: 0;">Bonferroni</span> Conservative multiple testing correction method that adjusts p-values according to the number of statistical tests performed, controlling the family-wise error rate.<br>
                                                                         <span class="badge bg-info-subtle text-secondary border rounded-pill" style="font-size: 0.85em; text-indent: 0;">Benjamini-Hochberg (FDR)</span> Controls the expected proportion of false discoveries among statistically significant results.<br>
                                                                         </li>
@@ -1621,10 +1621,8 @@
                                                                 <td><strong>Significance Threshold</strong><br>
                                                                     <span class="badge bg-light text-secondary border ms-1 mt-2" style="font-size: 0.7rem; padding-left: 8px;">Advanced Parameters</span></td>
                                                                 <td>Allows users to define the statistical significance threshold for functional enrichment analysis, retaining only functional terms with adjusted p-values below the selected threshold.</td>
-                                                                <td class="ps-2"> 
-                                                                    <code>p_adj &lt; 0.01</code><br><code>p_adj &lt; 0.05</code><br><code>p_adj &lt; 0.10</code>
-                                                                </td>
-                                                            </tr>
+                                                                <td>e.g., <code>p_adj&lt;0.01</code>, <code>p_adj&lt;0.05</code>, and <code>p_adj&lt;0.10</code>.</td>
+                                                            </tr>    
                                                             <tr>
                                                                 <td><strong>Significance Score</strong><br>
                                                                     <span class="badge bg-light text-secondary border ms-1 mt-2" style="font-size: 0.7rem;">Bar Chart Metric</span></td>
@@ -1652,12 +1650,12 @@
                                                             <tr>
                                                                 <td><strong>Term Name</strong></td>
                                                                 <td>Descriptive name of the enriched biological process, molecular function, cellular component, pathway, or phenotype.</td>
-                                                                <td>e.g., <code>Chemical synaptic transmission</code>, <code>Glutamatergic synapse</code>, <code>Autistic behavior</code></td>
+                                                                <td>e.g., <code>Chemical synaptic transmission</code>, <code>Glutamatergic synapse</code>, <code>Autistic behavior</code>.</td>
                                                             </tr>
                                                             <tr>
                                                                 <td><strong>Adjusted P-Value</strong></td>
                                                                 <td>Statistical significance of the observed enrichment after correction for multiple hypothesis testing. Lower values indicate stronger statistical evidence of enrichment.</td>
-                                                                <td>Numeric value (e.g., 2.35 × 10⁻⁶).</td>
+                                                                <td>Numeric value (e.g., <code>2.35 × 10⁻⁶</code>).</td>
                                                             </tr>
                                                             <tr>
                                                                 <td><strong>Overlap ($k$/$N$)</strong></td>
